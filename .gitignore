@@ -1,0 +1,4 @@
+node_modules/
+namabot-state.json
+namabot.config.json
+*.log
